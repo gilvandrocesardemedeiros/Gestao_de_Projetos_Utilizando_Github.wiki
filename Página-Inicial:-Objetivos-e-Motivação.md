@@ -1,0 +1,3 @@
+# Este projeto foi desenvolvido de maneira colaborativa entre os colegas Gilvandro Medeiros e João Belau, principais contribuidores para este repositório até a presente data. 
+# A motivação para o desenvolvimento deste trabalho veio do incentivo de colegas e professores do Mestrado Profissional em Ciência, Tecnologia e Inovação, vinculado ao Programa de Pós-Graduação em Ciência, Tecnologia e Inovação (PPGCTI) da Universidade Federal do Rio Grande do Norte (UFRN).
+# Com este projeto, visamos apresentar o Github como uma ferramenta de gestão de projetos em geral, explorando suas vantagens, benefícios e ferramentas úteis para gestores e empreendedores poderem iniciar, acompanhar e monitorar a evolução de projetos através do Github.
